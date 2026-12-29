@@ -1,0 +1,16 @@
+{
+  "name": "agent-asks",
+  "owner": {
+    "name": "Thomas Kramer",
+    "url": "https://github.com/Takramer"
+  },
+  "plugins": [
+    {
+      "name": "agent-asks",
+      "source": "./",
+      "description": "A Claude skill for the moments software acts for a person: the card that asks for a yes, the receipt, what to say when it fails, and an ad that sits beside an assistant.",
+      "version": "1.0.0",
+      "license": "MIT"
+    }
+  ]
+}

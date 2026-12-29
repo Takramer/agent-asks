@@ -1,0 +1,22 @@
+{
+  "name": "agent-asks",
+  "version": "1.0.0",
+  "description": "A Claude skill for the moments software acts for a person: the card that asks for a yes, the receipt, what to say when it fails, and an ad that sits beside an assistant.",
+  "author": {
+    "name": "Thomas Kramer",
+    "url": "https://github.com/Takramer"
+  },
+  "homepage": "https://github.com/Takramer/agent-asks",
+  "repository": "https://github.com/Takramer/agent-asks",
+  "license": "MIT",
+  "keywords": [
+    "ux",
+    "ux writing",
+    "ai agents",
+    "trust",
+    "approval",
+    "human in the loop",
+    "error states",
+    "advertising"
+  ]
+}
